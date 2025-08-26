@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>LoanZim – Futuristic Loan Guide</title>
+  <style>
+    body { margin: 0; font-family: 'Segoe UI', sans-serif; background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364); color: #eee; }
+    header { text-align: center; padding: 50px 20px; background: rgba(0,0,0,0.8); box-shadow: 0 0 25px #00ffcc; }
+    header svg { display:block; margin:0 auto 15px; }
+    h1 { color: #00ffcc; font-size: 2.5em; margin: 0; }
+    p.tagline { color: #66ffff; font-size: 1.2em; margin-top: 10px; }
+    main { padding: 50px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 25px; }
+    .card { background: rgba(255,255,255,0.05); padding: 25px; border-radius: 20px; box-shadow: 0 0 20px rgba(0,255,204,0.3); text-align: center; transition: transform .3s, box-shadow .3s; }
+    .card:hover { transform: translateY(-8px); box-shadow: 0 0 35px rgba(0,255,204,0.6); }
+    .card h2 { color: #00ffcc; margin-bottom: 15px; }
+    .card a { display: inline-block; margin-top: 10px; color: #fff; background: linear-gradient(90deg,#00ffcc,#0099ff); padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold; transition: background .3s; }
+    .card a:hover { background: linear-gradient(90deg,#0099ff,#00ffcc); }
+    .advice-section { padding: 40px 20px; background: rgba(255,255,255,0.05); margin: 40px 20px; border-radius: 15px; box-shadow: 0 0 25px rgba(0,255,204,0.2); }
+    .advice-section h2 { color: #00ffcc; margin-bottom: 30px; text-align: center; font-size: 2em; }
+    .advice-section h3 { color: #66ffff; margin-top: 25px; margin-bottom: 10px; font-size: 1.5em; border-bottom: 2px solid #00ffcc; padding-bottom: 5px; }
+    .advice-section p { margin-bottom: 12px; line-height: 1.6; }
+    ul.general-advice { margin-top: 20px; padding-left: 20px; }
+    ul.general-advice li { margin-bottom: 10px; }
+    footer { text-align: center; padding: 20px; background: rgba(0,0,0,0.9); color: #00ffcc; box-shadow: inset 0 0 20px #00ffcc; }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Inline Futuristic SVG Logo -->
+    <svg width="120" height="80" viewBox="0 0 240 160" role="img" aria-label="LoanZim Logo">
+      <defs>
+        <linearGradient id="lzGrad" x1="0" x2="1" y1="0" y2="1">
+          <stop offset="0%" stop-color="#00ffcc"/>
+          <stop offset="100%" stop-color="#66ffff"/>
+        </linearGradient>
+        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+          <feMerge>
+            <feMergeNode in="coloredBlur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+      <g filter="url(#glow)">
+        <path d="M20 30 H90 V50 H45 V130 H20 Z" fill="url(#lzGrad)"/>
+        <path d="M110 30 H220 V55 H150 L220 130 H120 L110 115 H175 L110 55 Z" fill="url(#lzGrad)"/>
+      </g>
+      <text x="120" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#00ffcc" style="letter-spacing:2px">LOANZIM</text>
+    </svg>
+    <h1>LoanZim</h1>
+    <p class="tagline">Your Futuristic Gateway to Loan Options in Zimbabwe</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>EcoCash KaShagi</h2>
+      <p>Instant mobile loans via EcoCash wallet.</p>
+      <a href="https://www.stewardbank.co.zw/for-you/personal-banking/kashagi-personal-loan" target="_blank">Visit Site</a>
+    </div>
+
+    <div class="card">
+      <h2>HiMoney</h2>
+      <p>Collateral-free loans with flexible repayment terms.</p>
+      <a href="https://himoney.co.zw" target="_blank">Visit Site</a>
+    </div>
+
+    <div class="card">
+      <h2>ZimLoan</h2>
+      <p>Fast mobile loans with quick approvals.</p>
+      <a href="https://zimloan.co.zw" target="_blank">Visit Site</a>
+    </div>
+
+    <div class="card">
+      <h2>Stanbic Loans</h2>
+      <p>Bank-backed personal and business loan solutions.</p>
+      <a href="https://www.stanbicbank.co.zw/zimbabwe/personal/products-and-services/borrow/personal-loans" target="_blank">Visit Site</a>
+    </div>
+
+    <div class="card">
+      <h2>Zimbabwe Women’s Microfinance Bank</h2>
+      <p>Loans supporting women entrepreneurs and small businesses.</p>
+      <a href="https://www.zwmb.co.zw" target="_blank">Visit Site</a>
+    </div>
+  </main>
+
+  <section class="advice-section">
+    <h2>Loan Advice & Tips</h2>
+
+    <h3>EcoCash KaShagi</h3>
+    <p>💡 Only borrow what you can repay quickly, as EcoCash KaShagi loans may carry high interest for late payments. Use this for emergency short-term needs only.</p>
+    <p>📌 Ensure your EcoCash wallet has enough balance for repayments to avoid penalties.</p>
+    <p>📌 Avoid rolling over loans as costs can accumulate rapidly.</p>
+    <p>📌 Consider this option for urgent medical, travel, or household needs—not long-term projects.</p>
+    <p>📌 Repay early if possible to maintain a strong borrowing record.</p>
+    <p>📌 Monitor SMS notifications for due dates closely.</p>
+    <p>📌 Keep records of every transaction for accountability.</p>
+
+    <h3>HiMoney</h3>
+    <p>💡 Check repayment schedules carefully. While collateral-free, defaulting can still impact your credit score. Great for small, quick financial gaps but avoid over-borrowing.</p>
+    <p>📌 Review the loan calculator on their site before applying.</p>
+    <p>📌 Don’t take multiple HiMoney loans at once; it may strain repayments.</p>
+    <p>📌 Best for bridging short income gaps, like school fees or emergency bills.</p>
+    <p>📌 Build a positive repayment history to increase future limits.</p>
+    <p>📌 Watch out for processing fees in addition to interest.</p>
+    <p>📌 Avoid borrowing if you don’t have a steady repayment source.</p>
+
+    <h3>ZimLoan</h3>
+    <p>💡 Compare their interest rates with competitors to ensure you’re getting a fair deal. Always read the fine print about penalties for late payments.</p>
+    <p>📌 ZimLoan is fast—useful for urgent financial gaps.</p>
+    <p>📌 Avoid default, as penalties can be severe and instant.</p>
+    <p>📌 Cross-check loan limits with your actual repayment ability.</p>
+    <p>📌 Track repayment dates digitally to avoid missing deadlines.</p>
+    <p>📌 Ensure mobile network reliability to prevent loan processing delays.</p>
+    <p>📌 Good for emergencies, but not ideal for large projects.</p>
+
+    <h3>Stanbic Loans</h3>
+    <p>💡 These loans are more secure and reliable but may require strict qualification criteria and collateral. Best suited for larger personal or business investments.</p>
+    <p>📌 Prepare all required documentation beforehand (salary slips, IDs, proof of residence).</p>
+    <p>📌 Evaluate fixed vs variable interest rates before committing.</p>
+    <p>📌 Consider insuring your loan to safeguard against unforeseen risks.</p>
+    <p>📌 Best for mortgages, business expansion, and long-term investments.</p>
+    <p>📌 Loan approval may take longer—plan ahead for timing.</p>
+    <p>📌 Maintain a good credit history to increase approval chances.</p>
+
+    <h3>Zimbabwe Women’s Microfinance Bank</h3>
+    <p>💡 Ideal for women-led initiatives. Check eligibility and business plan requirements before applying. A good option for entrepreneurial growth and empowerment.</p>
+    <p>📌 Tailored for women entrepreneurs—prepare a clear business plan.</p>
+    <p>📌 Join group lending schemes for better access to funds.</p>
+    <p>📌 Ensure your project aligns with empowerment goals to improve approval chances.</p>
+    <p>📌 Consider attending their financial literacy training sessions.</p>
+    <p>📌 Explore support for agriculture, small trade, and services sectors.</p>
+    <p>📌 Leverage the loans for income-generating activities, not consumption.</p>
+
+    <h3>General Loan Advice</h3>
+    <ul class="general-advice">
+      <li>✅ Always compare interest rates across providers before committing.</li>
+      <li>✅ Avoid taking multiple loans at once—it can trap you in a debt cycle.</li>
+      <li>✅ Borrow only what you need, not the maximum you qualify for.</li>
+      <li>✅ Always read the terms and conditions carefully, including penalties for late repayment.</li>
+      <li>✅ Have a repayment plan in place before taking the loan.</li>
+      <li>✅ Use loans for productive purposes (e.g., education, business) rather than luxury spending.</li>
+      <li>✅ Maintain a good repayment history—it improves your creditworthiness for bigger loans in the future.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 <a href="https://www.loanzim.com" target="_blank" style="color:#00ffcc;">LoanZim.com</a> | Futuristic Financial Resource</p>
+  </footer>
+</body>
+</html>
